@@ -54,5 +54,5 @@ O projeto é composto pelas seguintes classes:
 
 ## 👨‍💻 Autor
 
-Felipe Guedes Monteiro
+Felipe Guedes Monteiro,
 Projeto desenvolvido para fins acadêmicos.
